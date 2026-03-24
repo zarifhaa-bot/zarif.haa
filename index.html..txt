@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تبلیغات من</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+background-color: #f4f4f4;
+}
+header {
+background: #333;
+color: white;
+padding: 20px;
+text-align: center;
+}
+.hero {
+padding: 50px;
+text-align: center;
+background: #007BFF;
+color: white;
+}
+.hero h1 {
+margin: 0;
+font-size: 40px;
+}
+.section {
+padding: 40px;
+text-align: center;
+}
+.btn {
+display: inline-block;
+padding: 10px 20px;
+background: #28a745;
+color: white;
+text-decoration: none;
+border-radius: 5px;
+}
+footer {
+background: #333;
+color: white;
+text-align: center;
+padding: 10px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>برند شما</h1>
+<p>بهترین خدمات برای شما</p>
+</header>
+
+<div class="hero">
+<h1>محصول شگفت‌انگیز ما</h1>
+<p>همین حالا امتحان کنید!</p>
+<a href="#" class="btn">خرید کنید</a>
+</div>
+
+<div class="section">
+<h2>درباره ما</h2>
+<p>ما بهترین خدمات را با کیفیت عالی ارائه می‌دهیم.</p>
+</div>
+
+<div class="section">
+<h2>تماس با ما</h2>
+<p>ایمیل: example@email.com</p>
+</div>
+
+<footer>
+<p>© 2026 همه حقوق محفوظ است</p>
+</footer>
+
+</body>
+</html>
